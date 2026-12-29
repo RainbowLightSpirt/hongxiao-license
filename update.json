@@ -1,8 +1,8 @@
 {
- "version": "1.3.0",
- "date": "2026-12-27",
- "notes": "· 新增「一键更新」：有新版本时首页右上角会出现「新版本 v1.3.x」的小提示，点它能看到更新说明，再点「立即更新」，自动下载、替换并重新打开，不用再手动解压覆盖\n· 设置页新增「检查更新」，并显示当前版本号\n· 其余功能和 v1.2.0 完全一样：账号、进度、词库、回访都不动",
- "url": "https://github.com/RainbowLightSpirt/hongxiao-release/releases/download/v1.3.0/hongxiao-v1.3.0.zip",
- "sha256": "130899d16b08702c58862945ce480fe6c9bb40c0a3bf12d9779c0d9472b87758",
- "size": 52358916
+ "version": "1.3.1",
+ "date": "2026-12-29",
+ "notes": "· 修好了手机回访「离开电脑、没网就打不开」的问题：配对后手机不连电脑的 Wi-Fi 也能离线做回访，回到同一 Wi-Fi 会自动同步\n· 用微信打开手机页时会有提示，引导用浏览器打开（微信里不能添加到主屏幕、不能离线）\n· 新增 1 分钟演示视频：电脑「📱 手机」弹窗里、手机页面上都能点开看\n· 账号、进度、词库、手机配对都原样保留，不用重新弄",
+ "url": "https://github.com/RainbowLightSpirt/hongxiao-release/releases/download/v1.3.1/hongxiao-v1.3.1.zip",
+ "sha256": "dddf40b42b94618c8f2ae2261f3a2ae224fd105124ea33f82104797e1990b52d",
+ "size": 52736815
 }
